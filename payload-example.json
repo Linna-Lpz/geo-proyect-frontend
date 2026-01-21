@@ -1,0 +1,30 @@
+{
+  "precio_min": 1333.3333333333333,
+  "precio_max": 5333.333333333333,
+  "dormitorios_min": 1,
+  "banos_min": 1,
+  "comunas_preferidas": ["Santiago", "La Reina", "Ñuñoa"],
+  "tipo_inmueble_preferido": "Casa",
+  "peso_precio": 0.23809523809523808,
+  "peso_ubicacion": 0.23809523809523808,
+  "peso_tamano": 0.23809523809523808,
+  "peso_transporte": 0.23809523809523808,
+  "peso_educacion": 0,
+  "peso_salud": 0,
+  "peso_servicios": 0,
+  "peso_areas_verdes": 0.047619047619047616,
+  "peso_edificio": 0,
+  "transporte": {
+    "importancia_metro": 5,
+    "distancia_maxima_metro_m": 1000,
+    "importancia_buses": 0,
+    "distancia_maxima_buses_m": 9999999
+  },
+  "areas_verdes": {
+    "importancia_parques": 1,
+    "distancia_maxima_parques_m": 1500,
+    "importancia_plazas": 0,
+    "distancia_maxima_plazas_m": 9999999,
+    "importancia_ciclovias": 0
+  }
+}

@@ -1,0 +1,212 @@
+
+
+{
+    "total_encontradas": 107,
+    "total_analizadas": 107,
+    "recomendaciones": [
+        {
+            "id": 6554,
+            "direccion": "Chiloé 1 - 300, Santiago, Santiago, Chile",
+            "comuna": "Santiago",
+            "tipo_propiedad": "Casa",
+            "precio": 57412500.0,
+            "divisa": "CLP",
+            "superficie_util": 51.0,
+            "dormitorios": 2,
+            "banos": 1,
+            "estacionamientos": 0,
+            "latitud": -33.4630386,
+            "longitud": -70.6459066,
+            "gastos_comunes": null,
+            "orientacion": null,
+            "numero_piso": null,
+            "cantidad_pisos": null,
+            "bodegas": 0,
+            "score_total": 98.07,
+            "score_confianza": 0.5,
+            "scores_por_categoria": [
+                {
+                    "categoria": "Precio",
+                    "score": 95.05833333333334,
+                    "peso": 0.23809523809523808,
+                    "contribucion": 22.632936507936506,
+                    "explicacion": "Excelente precio (1,531 UF ($57,412,500 CLP))",
+                    "factores_positivos": [
+                        "Precio muy competitivo: 1,531 UF ($57,412,500 CLP)",
+                        "Precio/m²: 30 UF ($1,125,735 CLP)"
+                    ],
+                    "factores_negativos": []
+                },
+                {
+                    "categoria": "Ubicación",
+                    "score": 100.0,
+                    "peso": 0.23809523809523808,
+                    "contribucion": 23.809523809523807,
+                    "explicacion": "Comuna preferida: Santiago",
+                    "factores_positivos": [
+                        "Ubicado en Santiago (tu comuna preferida)"
+                    ],
+                    "factores_negativos": []
+                },
+                {
+                    "categoria": "Tamaño",
+                    "score": 70.0,
+                    "peso": 0.23809523809523808,
+                    "contribucion": 16.666666666666664,
+                    "explicacion": "51.0m²",
+                    "factores_positivos": [],
+                    "factores_negativos": []
+                },
+                {
+                    "categoria": "Transporte",
+                    "score": 59.83470174375,
+                    "peso": 0.23809523809523808,
+                    "contribucion": 14.246357558035713,
+                    "explicacion": "Metro cercano (606m)",
+                    "factores_positivos": [
+                        "Metro a 606m - excelente acceso"
+                    ],
+                    "factores_negativos": []
+                },
+                {
+                    "categoria": "Áreas Verdes",
+                    "score": 50.0,
+                    "peso": 0.047619047619047616,
+                    "contribucion": 2.380952380952381,
+                    "explicacion": "Sin datos de parques",
+                    "factores_positivos": [],
+                    "factores_negativos": []
+                },
+                {
+                    "categoria": "Satisfacción ML",
+                    "score": 61.1,
+                    "peso": 0.3,
+                    "contribucion": 18.33,
+                    "explicacion": "LightGBM: 6.1/10 (Bueno)",
+                    "factores_positivos": [
+                        "Predicción ML: Bueno"
+                    ],
+                    "factores_negativos": []
+                }
+            ],
+            "satisfaccion_score": 6.11,
+            "satisfaccion_nivel": "Bueno",
+            "resumen_explicacion": "Buena opción",
+            "puntos_fuertes": [
+                "Precio: Excelente precio (1,531 UF ($57,412,500 CLP))",
+                "Ubicación: Comuna preferida: Santiago"
+            ],
+            "puntos_debiles": [
+                "Sin debilidades significativas"
+            ],
+            "distancias": {
+                "metro_m": 606.6
+            }
+        },
+        {
+            "id": 6718,
+            "direccion": "Lord Cochrane 1538, Santiago, Santiago, Chile",
+            "comuna": "Santiago",
+            "tipo_propiedad": "Casa",
+            "precio": 77850000.0,
+            "divisa": "CLP",
+            "superficie_util": 75.0,
+            "dormitorios": 4,
+            "banos": 2,
+            "estacionamientos": 0,
+            "latitud": -33.4503743,
+            "longitud": -70.654608,
+            "gastos_comunes": null,
+            "orientacion": null,
+            "numero_piso": null,
+            "cantidad_pisos": null,
+            "bodegas": 0,
+            "score_total": 97.69,
+            "score_confianza": 0.5,
+            "scores_por_categoria": [
+                {
+                    "categoria": "Precio",
+                    "score": 81.43333333333334,
+                    "peso": 0.23809523809523808,
+                    "contribucion": 19.38888888888889,
+                    "explicacion": "Excelente precio (2,076 UF ($77,850,000 CLP))",
+                    "factores_positivos": [
+                        "Precio muy competitivo: 2,076 UF ($77,850,000 CLP)",
+                        "Precio/m²: 27 UF ($1,038,000 CLP)"
+                    ],
+                    "factores_negativos": []
+                },
+                {
+                    "categoria": "Ubicación",
+                    "score": 100.0,
+                    "peso": 0.23809523809523808,
+                    "contribucion": 23.809523809523807,
+                    "explicacion": "Comuna preferida: Santiago",
+                    "factores_positivos": [
+                        "Ubicado en Santiago (tu comuna preferida)"
+                    ],
+                    "factores_negativos": []
+                },
+                {
+                    "categoria": "Tamaño",
+                    "score": 70.0,
+                    "peso": 0.23809523809523808,
+                    "contribucion": 16.666666666666664,
+                    "explicacion": "75.0m²",
+                    "factores_positivos": [],
+                    "factores_negativos": []
+                },
+                {
+                    "categoria": "Transporte",
+                    "score": 72.39683627,
+                    "peso": 0.23809523809523808,
+                    "contribucion": 17.237341969047616,
+                    "explicacion": "Metro cercano (104m)",
+                    "factores_positivos": [
+                        "Metro a 104m - excelente acceso"
+                    ],
+                    "factores_negativos": []
+                },
+                {
+                    "categoria": "Áreas Verdes",
+                    "score": 50.0,
+                    "peso": 0.047619047619047616,
+                    "contribucion": 2.380952380952381,
+                    "explicacion": "Sin datos de parques",
+                    "factores_positivos": [],
+                    "factores_negativos": []
+                },
+                {
+                    "categoria": "Satisfacción ML",
+                    "score": 60.699999999999996,
+                    "peso": 0.3,
+                    "contribucion": 18.209999999999997,
+                    "explicacion": "LightGBM: 6.1/10 (Bueno)",
+                    "factores_positivos": [
+                        "Predicción ML: Bueno"
+                    ],
+                    "factores_negativos": []
+                }
+            ],
+            "satisfaccion_score": 6.07,
+            "satisfaccion_nivel": "Bueno",
+            "resumen_explicacion": "Buena opción",
+            "puntos_fuertes": [
+                "Precio: Excelente precio (2,076 UF ($77,850,000 CLP))",
+                "Ubicación: Comuna preferida: Santiago",
+                "Metro a 104m"
+            ],
+            "puntos_debiles": [
+                "Sin debilidades significativas"
+            ],
+            "distancias": {
+                "metro_m": 104.1
+            }
+        }
+    ],
+    "modelo_version": "v3.0_LightGBM_Satisfaccion",
+    "timestamp": "2026-01-21T22:50:36.927909",
+    "sugerencias": [
+        "Tu rango de precio es muy estrecho. Ampliarlo en $20.000-30.000 podría darte más opciones."
+    ]
+}
