@@ -15,6 +15,12 @@
         >
           <i class="pi pi-search mr-2"></i>Encontrar Mi Propiedad Ideal
         </NuxtLink>
+        <NuxtLink 
+          to="/chatGemini"
+          class="inline-block px-8 py-4 bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700 text-white text-lg font-semibold rounded-lg transition-all shadow-md hover:shadow-lg ml-4"
+        >
+          <i class="pi pi-sparkles mr-2"></i>Chat con IA
+        </NuxtLink>
       </div>
 
       <!-- Features -->
